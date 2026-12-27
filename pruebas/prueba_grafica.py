@@ -70,7 +70,7 @@ class Ventana:
         self.campo_conexion = ttk.Entry(marco, textvariable=self.conexion, width=22)
         self.campo_conexion.pack(side='left', padx=(4, 8))
         ttk.Label(marco, text='Baudios:').pack(side='left')
-        self.baudios = tk.StringVar(value='57600')
+        self.baudios = tk.StringVar(value='115200')
         self.campo_baudios = ttk.Entry(marco, textvariable=self.baudios, width=8)
         self.campo_baudios.pack(side='left', padx=(4, 12))
         self.permitir = tk.BooleanVar()
